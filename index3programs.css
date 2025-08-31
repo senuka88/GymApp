@@ -1,0 +1,312 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Philosopher:wght@700&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: 0.2s linear;
+  text-transform: capitalize;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #212020;
+}
+
+.navbtn {
+  background: tomato;
+  color: #fff;
+  font-size: 16px;
+  padding: 12px;
+  border-radius: 4px;
+  border: none;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1.5rem 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.header .logo {
+  font-size: 22px;
+  font-weight: bolder;
+  color: #fff;
+  padding-right: 10px;
+}
+
+.header .logo i {
+  color: #fff;
+  padding: 0.5rem;
+}
+
+.header .navbar a {
+  font-size: 1.1rem;
+  margin: 0 1rem;
+  color: #fff;
+}
+
+.header .navbar a:hover {
+  color: #baa6cf;
+}
+
+
+.logoutbutton {
+  background-color: red;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 16px;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.logoutbutton:hover {
+  background-color: darkred;
+  color: #fff;
+}
+
+
+.programs {
+  padding: 100px 5%;
+  background: url('692039.jpg') no-repeat center center;
+  background-size: cover;
+  text-align: center;
+  position: relative;
+  color: white;
+  margin-top: 50px;
+}
+
+.programs h2 {
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+  color: #ff3d00; 
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.6), 0 0 25px rgba(255, 61, 0, 1); 
+}
+
+
+.servicescontent {
+  background-image: url('unsplash.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 60px 0; 
+  text-align: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.servicescontent h1 {
+  background: rgba(0, 0, 0, 0.7); 
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  color: #ff3d00;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.6), 0 0 25px rgba(255, 61, 0, 1);
+}
+
+
+.services {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.service {
+  background: linear-gradient(135deg, #fcfcfc); 
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 4px 5px 10px rgba(0, 0, 0, 0.2);
+  max-width: 300px;
+  text-align: center;
+  color: #fff;
+  border: 2px solid #000; 
+}
+
+.service:hover {
+  transform: scale(1.05);
+}
+
+.service img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.service h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #333;
+}
+
+.service p {
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+
+.reviews {
+  padding: 30px 5%;
+  background: rgb(51, 51, 49);
+  text-align: center;
+}
+
+.reviews h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #d4c1c1;
+}
+
+.reviewbox {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.reviewboxinfo {
+  background: rgb(238, 159, 90);
+  padding: 30px;
+  max-width: 350px;
+  border-radius: 10px;
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s;
+  width: 300px;
+  border: 4px solid #000; 
+}
+
+.reviewboxinfo:hover {
+  transform: scale(1.05);
+}
+
+.reviewboxinfo img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.reviewboxinfo p {
+  font-size: 16px;
+  color: #555;
+  margin: 15px 0;
+}
+
+.reviewboxinfo h3 {
+  font-size: 20px;
+  color: #333;
+  font-weight: 600;
+}
+
+.reviewboxinfo p:last-of-type {
+  font-style: italic;
+  color: #888;
+}
+
+.footer {
+  background-color: #272626;
+  color: #fff;
+  padding: 30px 20px;
+  border-top: 1px solid #444;
+}
+
+.footerinfo {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.footerlogo {
+  flex: 1 1 150px;
+}
+
+.logoimg {
+  width: 120px;
+  height: auto;
+  border-radius: 8px;
+  background-color: #111;
+  padding: 5px;
+}
+
+.footerlinks {
+  flex: 1 1 200px;
+}
+
+.footerlinks ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerlinks ul li {
+  margin: 10px 0;
+}
+
+.footerlinks ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.footerlinks ul li a:hover {
+  color: #28a745;
+}
+
+.footercontactinfo,
+.footer-social {
+  flex: 1 1 250px;
+}
+
+.footercontactinfo p,
+.footercontactinfo a {
+  font-size: 15px;
+  margin: 6px 0;
+}
+
+.footercontactinfo a:hover,
+.footer-social a:hover {
+  color: #28a745;
+}
+
+.icons {
+  font-size: 20px;
+  color: #fff;
+  margin-right: 10px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.text {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+
+
+
+
+

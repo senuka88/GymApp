@@ -1,0 +1,168 @@
+-- phpMyAdmin SQL Dump
+-- version 5.2.1
+-- https://www.phpmyadmin.net/
+--
+-- Host: 127.0.0.1:3306
+-- Generation Time: Apr 25, 2025 at 05:41 PM
+-- Server version: 9.1.0
+-- PHP Version: 8.3.14
+
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+
+--
+-- Database: `fitzone`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `admin`
+--
+
+DROP TABLE IF EXISTS `admin`;
+CREATE TABLE IF NOT EXISTS `admin` (
+  `fullname` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL,
+  `email` varchar(100) NOT NULL,
+  `password` varchar(255) NOT NULL,
+  `mobile_no` int NOT NULL,
+  PRIMARY KEY (`email`)
+) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `admin`
+--
+
+INSERT INTO `admin` (`fullname`, `email`, `password`, `mobile_no`) VALUES
+('Jordan', 'jordan@gmail.com', '345', 718406724),
+('Kefe Perera', 'kefe@gmail.com', '4500', 981111112),
+('jordan Lanson', 'ff@gmail.com', '5000', 981111111),
+('Suresh Perera', 'suresh@gmail.com', '234567', 789654321);
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `blogs`
+--
+
+DROP TABLE IF EXISTS `blogs`;
+CREATE TABLE IF NOT EXISTS `blogs` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `title` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci DEFAULT NULL,
+  `author` varchar(50) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci DEFAULT NULL,
+  `content` text,
+  `image` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci DEFAULT NULL,
+  `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`)
+) ENGINE=MyISAM AUTO_INCREMENT=17 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `blogs`
+--
+
+INSERT INTO `blogs` (`id`, `title`, `author`, `content`, `image`, `created_at`) VALUES
+(15, 'Is Dirty Bulking Healthy For you?', 'Jonathan Stewart', 'Dirty bulking is a method of weight gain, typically for muscle building, where individuals consume a large caloric surplus, often through high-calorie foods, including less nutritious options. The primary goal is rapid muscle growth, but it also leads to significant body fat gain', 'images/blogs_image/Is_Dirty_Bulking_Healthy_For_you__Jonathan_Stewart_1745231610.jpg', '2025-04-21 10:33:30'),
+(16, 'Is Dirty Bulking Healthy For you?', 'Jonathan Stewart', 'Dirty bulking is a method of weight gain, typically for muscle building, where individuals consume a large caloric surplus, often through high-calorie foods, including less nutritious options. The primary goal is rapid muscle growth, but it also leads to significant body fat gain', 'images/blogs_image/Is_Dirty_Bulking_Healthy_For_you__Jonathan_Stewart_1745232147.jpg', '2025-04-21 10:42:27');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `employees`
+--
+
+DROP TABLE IF EXISTS `employees`;
+CREATE TABLE IF NOT EXISTS `employees` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `fullname` varchar(100) NOT NULL,
+  `address` varchar(255) NOT NULL,
+  `DOB` date NOT NULL,
+  `telephone` varchar(15) NOT NULL,
+  `email1` varchar(100) NOT NULL,
+  `enterpass` varchar(255) NOT NULL,
+  `gender` varchar(10) NOT NULL,
+  `position` varchar(50) NOT NULL,
+  `join_date` date NOT NULL,
+  `program` varchar(100) NOT NULL,
+  `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `email1` (`email1`)
+) ENGINE=MyISAM AUTO_INCREMENT=16 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `employees`
+--
+
+INSERT INTO `employees` (`id`, `fullname`, `address`, `DOB`, `telephone`, `email1`, `enterpass`, `gender`, `position`, `join_date`, `program`, `created_at`) VALUES
+(15, 'Jonathan Hudson', '99 Ernest Lane , Moratuwa', '2025-04-06', '0745432897', 'jonathan@gmail.com', '222222', 'Male', 'Quarterly', '2025-04-08', 'diet plans', '2025-04-22 10:42:47'),
+(13, 'Joburg Williamson', '99 Ernest Lane , Moratuwa', '2025-04-06', '0745432897', 'joburg@gmail.com', '345678', 'Male', 'Quarterly', '2025-04-14', 'diet plans', '2025-04-21 10:16:10'),
+(12, 'Gory Williams', '23/2 Jeong Street , Colombo', '2025-04-13', '0789654321', 'Gory@gmail.com', '500000', 'Female', 'Monthly', '2025-04-20', 'yoga', '2025-04-21 01:26:30'),
+(11, 'Philliphe Lane', '43/2 Chester Street , Lunawa', '2025-04-06', '0789654321', 'philliphe@gmail.com', '400000', 'Male', 'Monthly', '2025-04-08', 'zumba', '2025-04-21 01:25:12'),
+(10, 'Mason Crane', '43 Gofin Lane , Lunawa', '2025-04-08', '0756785434', 'mason@gmail.com', '456789', 'Male', 'Quarterly', '2025-04-07', 'strength', '2025-04-21 01:21:34');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `queries`
+--
+
+DROP TABLE IF EXISTS `queries`;
+CREATE TABLE IF NOT EXISTS `queries` (
+  `queryid` int NOT NULL AUTO_INCREMENT,
+  `useremail` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL,
+  `queryname` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL,
+  `querydescription` text NOT NULL,
+  PRIMARY KEY (`queryid`)
+) ENGINE=MyISAM AUTO_INCREMENT=32 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `queries`
+--
+
+INSERT INTO `queries` (`queryid`, `useremail`, `queryname`, `querydescription`) VALUES
+(31, 'matthew@gmail.com', 'How to select two programs at once as my workout plan?', 'I need to know how I can carry out with two workout programs specifically one for personal training & strength training'),
+(29, 'matthew@gmail.com', 'My payment has not been accepted', ' I provided my monthly fees but there have been multiple calls from the management saying they did not receive it'),
+(28, 'holes345@gmail.com', 'I cannot access to my account', ' I am unable to log in to my account even though I am entering the correct credentials. Please assist me in resolving this issue');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `users`
+--
+
+DROP TABLE IF EXISTS `users`;
+CREATE TABLE IF NOT EXISTS `users` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `fullname` varchar(100) DEFAULT NULL,
+  `address` text,
+  `dob` date DEFAULT NULL,
+  `telephone` varchar(15) DEFAULT NULL,
+  `email` varchar(100) DEFAULT NULL,
+  `password` varchar(255) DEFAULT NULL,
+  `gender` varchar(10) DEFAULT NULL,
+  `program` varchar(100) DEFAULT NULL,
+  `payment_plan` varchar(50) DEFAULT NULL,
+  `services` text,
+  PRIMARY KEY (`id`)
+) ENGINE=MyISAM AUTO_INCREMENT=24 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+--
+-- Dumping data for table `users`
+--
+
+INSERT INTO `users` (`id`, `fullname`, `address`, `dob`, `telephone`, `email`, `password`, `gender`, `program`, `payment_plan`, `services`) VALUES
+(20, 'Matthew Regard', '43 Exfolik Lane , Matara', '2025-04-13', '0789654321', 'matthew@gmail.com', '600000', 'Male', 'personal', 'Monthly', 'Nutrition Counselling'),
+(21, 'Wellness John', '32 Bert Lane , Kandy', '2025-04-13', '0789654326', 'john@gmail.com', '900000', 'Male', 'group', 'Quarterly', 'Nutrition Counselling'),
+(22, 'Quinton Perera', '42 Perera Mawatha , Jaffna', '2025-04-07', '0765432174', 'quinton@gmail.com', '800000', 'Male', 'strength', 'Monthly', 'Nutrition Counselling, Diet Plans'),
+(23, 'senuka Navarathna', '34 Ernest Place Rawathawatta', '2025-04-14', '0712346789', 'senu@gmail.com', '345678', 'Male', 'personal', 'Quarterly', 'Nutrition Counselling');
+COMMIT;
+
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
