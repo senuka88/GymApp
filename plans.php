@@ -42,8 +42,8 @@
     <br>
     <br>
 
-    <div class="priceplans">
-      <div class="priceplan">
+    <div class="pricing-container">
+      <div class="plan-card">
         <h2>Personal Training</h2>
         <p class="prices">Monthly - Rs. 8,000<br>Quarterly - Rs. 35,000<br>Annually - Rs. 60,000</p>
         <ul>
@@ -54,7 +54,7 @@
         </ul>
       </div>
 
-      <div class="priceplan">
+      <div class="plan-card">
         <h2>Strength Training</h2>
         <p class="prices">Monthly - Rs. 4,000<br>Quarterly - Rs. 28,000<br>Annually - Rs. 40,000</p>
         <ul>
@@ -65,7 +65,7 @@
         </ul>
       </div>
 
-      <div class="priceplan">
+      <div class="plan-card">
         <h2>Cardio Programs</h2>
         <p class="prices">Monthly - Rs. 3,500<br>Quarterly - Rs. 15,000<br>Annually - Rs. 35,000</p>
         <ul>
@@ -76,7 +76,7 @@
         </ul>
       </div>
 
-      <div class="priceplan">
+      <div class="plan-card">
         <h2>Group Classes</h2>
         <p class="prices">Monthly - Rs. 5,000<br>Quarterly - Rs. 30,000<br>Annually - Rs. 45,000</p>
         <ul>
@@ -87,49 +87,38 @@
         </ul>
       </div>
 
-      <div class="priceplan">
+      <div class="plan-card">
         <h2>Yoga Classes</h2>
         <p class="prices">Monthly - Rs. 7,000<br>Quarterly - Rs. 33,000<br>Annually - Rs. 50,000</p>
-
         <ul>
-
           <li>Traditional & Power Yoga sessions</li>
-
           <li>Calming ambience & relaxing music</li>
-
           <li>Free meditation guide</li>
-
           <li>Yoga mat (free for annual plan)</li>
-
         </ul>
-        
       </div>
     </div>
 
     <br>
     <br>
 
-    <section class="discounts">
-        <div class="discountinfo">
+    <section class="discount-section">
+        <div class="discount-content">
           <h2>Special Discounts & Offers</h2>
           <p>Take advantage of our limited-time deals and save big on your fitness journey!</p>
-          <div class="offers">
-      
-            <div class="offerboxinfo">
+          <div class="offers-container">
+            <div class="offer-card">
               <h3>🎉 New Member Offer</h3>
               <p>Get 15% OFF your first month when you sign up this week.</p>
             </div>
-      
-            <div class="offerboxinfo">
+            <div class="offer-card">
               <h3>💪 Refer a Friend</h3>
               <p>Refer a friend and both of you get Rs. 1,000 OFF your next payment.</p>
             </div>
-      
-            <div class="offerboxinfo">
+            <div class="offer-card">
               <h3>🔥 Annual Plan Bonus</h3>
               <p>Subscribe for a year and receive 2 personal training sessions for FREE!</p>
             </div>
-      
           </div>
         </div>
       </section>
